@@ -1324,5 +1324,30 @@
         "PlaybackSpeed": 0.794
       }
     ]
+  },
+  "THAILAND EDIT": {
+    "Cover": "rbxassetid://94215284059157",
+    "Songs": [
+      {
+        "AssetId": 74813765082962,
+        "Name": "BukanGrace & YokaMusic “Jangan Test Aku” (Thailand Edit) prod.0landrys!",
+        "PlaybackSpeed": 0.4348
+      },
+      {
+        "AssetId": 79932198852072,
+        "Name": "Nayla Fardila “Negoro Angin” (Thailand Edit) prod.",
+        "PlaybackSpeed": 0.4348
+      },
+      {
+        "AssetId": 87208026273261,
+        "Name": "Jenita Janet “Di Reject” (Thailand Edit) prod.0lan",
+        "PlaybackSpeed": 0.4348
+      },
+      {
+        "AssetId": 134966257437508,
+        "Name": "DJ NEGORO ANGIN STYLE THAILAND TREND FYP VIRAL TIK",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
