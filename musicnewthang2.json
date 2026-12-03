@@ -111,5 +111,20 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "REMIX_BARAT": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 82595064292001,
+        "Name": "DJ Sou Favela X Figurinha Enak Di Dengar Di Perjalanan ( Awan Axello Remix )",
+        "PlaybackSpeed": 0.4348
+      },
+      {
+        "AssetId": 105558245777881,
+        "Name": "DJ SO BABY COME LIGHT ME UP DJ INTO YOU REMIX JE",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
