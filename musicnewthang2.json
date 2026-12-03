@@ -48,5 +48,15 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "HIPDUD": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 83467579836576,
+        "Name": "Manda Cello “Gak Pake Lama” (Thailand Edit) prod.0landrys!",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
