@@ -28,5 +28,20 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "REMIX_INDO": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 77632149013922,
+        "Name": "DJ KOK MASIH RINDU VOC MINGSE SLOW BASS VIRAL TIKTOK STYLE TANTE V2 KHARIS SOPAN",
+        "PlaybackSpeed": 0.3636
+      },
+      {
+        "AssetId": 74110179576315,
+        "Name": "DJ SEPI TANPA KO Voc Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 KHARIS SOPAN",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
