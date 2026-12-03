@@ -91,5 +91,15 @@
   "RNB": {
     "Cover": "rbxassetid://83222051134414",
     "Songs": []
+  },
+  "MASHUP": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 105238895070446,
+        "Name": "Overboard X Just a dream [Taz Edit 2026] PCN",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
