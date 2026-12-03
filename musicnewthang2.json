@@ -8,5 +8,15 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "BLB_BARAT": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 114205617347855,
+        "Name": "MIRACLES X RIVER FLOWS IN YOU BLB EDIT ( AWAN AXELLO REMIX )",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
