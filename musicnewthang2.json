@@ -149,7 +149,13 @@
   },
   "JAWA": {
     "Cover": "rbxassetid://83222051134414",
-    "Songs": []
+    "Songs": [
+      {
+        "AssetId": 137961478053810,
+        "Name": "DJ NEGORO ANGIN YANG LAGI VIRAL DI TIKTOK ENAFF ME",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   },
   "MINANG": {
     "Cover": "rbxassetid://83222051134414",
