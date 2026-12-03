@@ -58,5 +58,17 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "BKB_INDO": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
+  },
+  "BKB_BARAT": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
+  },
+  "RNB_ORIGINAL": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
   }
 }
