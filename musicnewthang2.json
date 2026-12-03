@@ -285,5 +285,15 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "INDOBOUNCE": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 90381514524967,
+        "Name": "APA ARTINYA CINTA OSSHE 17 ( Cover ) Indobounce",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   }
 }
