@@ -81,16 +81,6 @@
         "AssetId": 105111499591734,
         "Name": "Amnesia",
         "PlaybackSpeed": 0.4348
-      },
-      {
-        "AssetId": 82595064292001,
-        "Name": "DJ Sou Favela X Figurinha Enak Di Dengar Di Perjalanan ( Awan Axello Remix )",
-        "PlaybackSpeed": 0.4348
-      },
-      {
-        "AssetId": 105558245777881,
-        "Name": "DJ SO BABY COME LIGHT ME UP DJ INTO YOU REMIX JE",
-        "PlaybackSpeed": 0.4348
       }
     ]
   },
@@ -151,5 +141,17 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "JAWA": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
+  },
+  "MINANG": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
+  },
+  "TIMUR": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": []
   }
 }
