@@ -76,7 +76,13 @@
   },
   "BKB_INDO": {
     "Cover": "rbxassetid://83222051134414",
-    "Songs": []
+    "Songs": [
+      {
+        "AssetId": 104109529614508,
+        "Name": "TERPUKAU BREAKBEAT SANTAI Dj Erde",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   },
   "BKB_BARAT": {
     "Cover": "rbxassetid://83222051134414",
