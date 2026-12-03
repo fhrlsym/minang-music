@@ -136,7 +136,13 @@
   },
   "BKB_BARAT": {
     "Cover": "rbxassetid://83222051134414",
-    "Songs": []
+    "Songs": [
+      {
+        "AssetId": 92049387117854,
+        "Name": "RIVER FLOW IN YOU STADIUM BREAKBEAT",
+        "PlaybackSpeed": 0.4348
+      }
+    ]
   },
   "RNB": {
     "Cover": "rbxassetid://83222051134414",
