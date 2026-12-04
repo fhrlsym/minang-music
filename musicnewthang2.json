@@ -491,5 +491,30 @@
         "PlaybackSpeed": 0.4348
       }
     ]
+  },
+  "POP_PUNK": {
+    "Cover": "rbxassetid://83222051134414",
+    "Songs": [
+      {
+        "AssetId": 97406387004255,
+        "Name": "SEVENTEEN (JKT48) Pop Punk",
+        "PlaybackSpeed": 0.794
+      },
+      {
+        "AssetId": 72780888702206,
+        "Name": "Disarankan Di Bandung",
+        "PlaybackSpeed": 0.4348
+      },
+      {
+        "AssetId": 104997908735474,
+        "Name": "IQRO' - RAIM LAODE POP PUNK",
+        "PlaybackSpeed": 0.794
+      },
+      {
+        "AssetId": 128986963495729,
+        "Name": "PUJAAN HATI POP PUNK",
+        "PlaybackSpeed": 0.794
+      }
+    ]
   }
 }
