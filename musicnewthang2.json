@@ -521,7 +521,18 @@
   },
   "MINANG": {
     "Cover": "rbxassetid://83222051134414",
-    "Songs": []
+    "Songs": [
+      {
+        "AssetId": 79370711216588,
+        "Name": "DJ MINANG JAN SAMPAI MANARUAH DANDAM BREAKBEAT DJ MINANG VIRAL TIK TOK TERBARU",
+        "PlaybackSpeed": 0.5556
+      },
+      {
+        "AssetId": 78397553841481,
+        "Name": "DJ Break Minang Tanti Batanti Paling Enak Remix Terbaru 2025",
+        "PlaybackSpeed": 0.5556
+      }
+    ]
   },
   "TIMUR": {
     "Cover": "rbxassetid://83222051134414",
